@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Link Guard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="22" height="22">
+    <h1>Link Guard</h1>
+    <label class="switch" title="Turn link checking on or off">
+      <input type="checkbox" id="enabled">
+      <span class="slider"></span>
+    </label>
+  </header>
+  <p class="status" id="status"></p>
+
+  <section>
+    <label class="row">
+      <input type="checkbox" id="quiet">
+      <span>Only show the card for suspicious or risky links</span>
+    </label>
+  </section>
+
+  <section>
+    <h2>Check a link</h2>
+    <form id="checkForm" class="inline">
+      <input id="checkInput" type="text" placeholder="Paste a link from a message or email" autocomplete="off" spellcheck="false">
+      <button type="submit">Check</button>
+    </form>
+    <div id="checkResult" class="result" hidden></div>
+  </section>
+
+  <section>
+    <h2>Trusted sites</h2>
+    <p class="hint">Links to these sites, and their subdomains, are always marked trusted.</p>
+    <button id="trustCurrent" class="ghost" hidden></button>
+    <form id="addForm" class="inline">
+      <input id="addInput" type="text" placeholder="example.com" autocomplete="off" spellcheck="false">
+      <button type="submit">Add</button>
+    </form>
+    <p class="error" id="addError" hidden></p>
+    <ul id="list"></ul>
+    <p class="hint" id="empty">No trusted sites yet.</p>
+  </section>
+
+  <button id="demo" class="ghost">Try it on sample links</button>
+  <footer>All checks run on your device. Nothing you browse is sent anywhere.</footer>
+  <script src="scorer.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

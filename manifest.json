@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Link Guard",
+  "version": "1.0.0",
+  "description": "Hover over any link to see a quick risk score and the reasons behind it. All checks run on your device.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_title": "Link Guard",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["scorer.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

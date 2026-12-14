@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Link Guard demo</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <main>
+    <h1>Link Guard demo</h1>
+    <p class="lead">Hover over each link below to see its risk card. None of these links open: the
+      risky ones use made-up <code>.example</code> addresses that don't exist.</p>
+
+    <section class="mail">
+      <div class="meta"><b>From:</b> Account Services &lt;alerts@notice.example&gt;</div>
+      <div class="meta"><b>Subject:</b> Your account will be blocked today</div>
+      <p>Dear customer, your KYC is pending. Update it now at
+        <a href="http://hdfcbank-kyc-update.example/login">www.hdfcbank.com</a>
+        or your account will be suspended.</p>
+      <p>You can also <a href="https://www.paypal.com@login-verify.example/">log in to PayPal</a>
+        to confirm your last payment.</p>
+    </section>
+
+    <section class="mail">
+      <div class="meta"><b>From:</b> GameDrops &lt;gifts@drops.example&gt;</div>
+      <div class="meta"><b>Subject:</b> You've been gifted Discord Nitro</div>
+      <p><a href="https://dlscord-nitro.example/gift">Claim your free Discord Nitro</a> before it expires.</p>
+      <p>Someone sent you a trade offer:
+        <a href="https://steamcommunlty.example/tradeoffer/new">steamcommunity.com/tradeoffer/new</a></p>
+      <p>Sign in with your <a href="https://xn--pple-43d.example/id">Apple ID</a> to collect your reward.</p>
+    </section>
+
+    <section class="mail">
+      <div class="meta"><b>Links worth a second look</b></div>
+      <ul>
+        <li><a href="https://bit.ly/3LinkGd">bit.ly/3LinkGd</a> (a shortened link)</li>
+        <li><a href="https://downloads.example/free-game-cheats.exe">Free game cheats (download)</a></li>
+      </ul>
+    </section>
+
+    <section class="mail">
+      <div class="meta"><b>Normal links</b></div>
+      <ul>
+        <li><a href="https://github.com/OllivianGuy/link-guard">github.com/OllivianGuy/link-guard</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Phishing">What is phishing?</a></li>
+      </ul>
+    </section>
+    <p class="note" id="note" hidden>Demo link, not opened.</p>
+  </main>
+  <script src="scorer.js"></script>
+  <script src="content.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
